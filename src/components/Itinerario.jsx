@@ -1,11 +1,11 @@
 
 const eventos = [
-    { hora: "11:30", nombre: "Ingreso de invitados a la Catedral", icono: "invitados" },
-    { hora: "12:00", nombre: "Ceremonia Religiosa", icono: "ceremonia" },
-    { hora: "14:00", nombre: "Recepción Casa Maya", icono: "recepcion" },
-    { hora: "14:30", nombre: "Vals", icono: "vals" },
-    { hora: "15:00", nombre: "Comida", icono: "comida" },
-    { hora: "16:00", nombre: "Baile", icono: "baile" },
+    { hora: "10:30", nombre: "Ingreso de invitados a la Catedral", icono: "invitados" },
+    { hora: "11:00", nombre: "Ceremonia Religiosa", icono: "ceremonia" },
+    { hora: "13:00", nombre: "Recepción Casa Maya", icono: "recepcion" },
+    { hora: "13:30", nombre: "Vals", icono: "vals" },
+    { hora: "14:00", nombre: "Comida", icono: "comida" },
+    { hora: "15:00", nombre: "Baile", icono: "baile" },
     { hora: "22:00", nombre: "Fin", icono: "fin" },
 ];
 
